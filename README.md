@@ -1,5 +1,7 @@
 # BarcodeQRGenerator
 
+![Demo](docs/demo.gif)
+
 A Java Swing desktop app that turns text into a **QR code or barcode** and saves it as a PNG. It is built on the [ZXing](https://github.com/zxing/zxing) library (bundled in `lib/`, Apache 2.0).
 
 ## Supported formats
